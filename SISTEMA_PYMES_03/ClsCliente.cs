@@ -5,7 +5,7 @@ using System.Text;
 //paso 1- Agregar las librerias necesarias
 using System.Data;
 using MySql.Data.MySqlClient;
-
+//Modificacion
 
 namespace SISTEMA_PYMES_03
 {
