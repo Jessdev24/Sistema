@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "C:\\Git\\Sistema\\SISTEMA_PYMES_03\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{597CDABB-A5C1-4AEA-A646-F2713354BF8B}|SISTEMA_PYMES_03\\SISTEMA_PYMES_03.csproj|c:\\git\\sistema\\sistema_pymes_03\\sistema_pymes_03\\frmmarca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{597CDABB-A5C1-4AEA-A646-F2713354BF8B}|SISTEMA_PYMES_03\\SISTEMA_PYMES_03.csproj|solutionrelative:sistema_pymes_03\\frmmarca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{597CDABB-A5C1-4AEA-A646-F2713354BF8B}|SISTEMA_PYMES_03\\SISTEMA_PYMES_03.csproj|c:\\git\\sistema\\sistema_pymes_03\\sistema_pymes_03\\frmarticulos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{597CDABB-A5C1-4AEA-A646-F2713354BF8B}|SISTEMA_PYMES_03\\SISTEMA_PYMES_03.csproj|solutionrelative:sistema_pymes_03\\frmarticulos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{597CDABB-A5C1-4AEA-A646-F2713354BF8B}|SISTEMA_PYMES_03\\SISTEMA_PYMES_03.csproj|c:\\git\\sistema\\sistema_pymes_03\\sistema_pymes_03\\clscliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{597CDABB-A5C1-4AEA-A646-F2713354BF8B}|SISTEMA_PYMES_03\\SISTEMA_PYMES_03.csproj|solutionrelative:sistema_pymes_03\\clscliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -14,17 +22,41 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmArticulos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Git\\Sistema\\SISTEMA_PYMES_03\\SISTEMA_PYMES_03\\frmArticulos.cs",
+              "RelativeDocumentMoniker": "SISTEMA_PYMES_03\\frmArticulos.cs",
+              "ToolTip": "C:\\Git\\Sistema\\SISTEMA_PYMES_03\\SISTEMA_PYMES_03\\frmArticulos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SISTEMA_PYMES_03\\frmArticulos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T14:32:54.178Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "frmMarca.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Git\\Sistema\\SISTEMA_PYMES_03\\SISTEMA_PYMES_03\\frmMarca.cs",
+              "RelativeDocumentMoniker": "SISTEMA_PYMES_03\\frmMarca.cs",
+              "ToolTip": "C:\\Git\\Sistema\\SISTEMA_PYMES_03\\SISTEMA_PYMES_03\\frmMarca.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SISTEMA_PYMES_03\\frmMarca.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T14:31:10.11Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "ClsCliente.cs",
               "DocumentMoniker": "C:\\Git\\Sistema\\SISTEMA_PYMES_03\\SISTEMA_PYMES_03\\ClsCliente.cs",
               "RelativeDocumentMoniker": "SISTEMA_PYMES_03\\ClsCliente.cs",
               "ToolTip": "C:\\Git\\Sistema\\SISTEMA_PYMES_03\\SISTEMA_PYMES_03\\ClsCliente.cs",
               "RelativeToolTip": "SISTEMA_PYMES_03\\ClsCliente.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAOAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-01T15:25:08.01Z",
               "EditorCaption": ""
