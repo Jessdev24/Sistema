@@ -68,7 +68,6 @@
             this.txtcodigo.Name = "txtcodigo";
             this.txtcodigo.Size = new System.Drawing.Size(117, 29);
             this.txtcodigo.TabIndex = 1;
-            this.txtcodigo.TextChanged += new System.EventHandler(this.txtcodigo_TextChanged);
             this.txtcodigo.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtcodigo_KeyPress);
             // 
             // label2
@@ -81,7 +80,6 @@
             this.label2.Size = new System.Drawing.Size(51, 25);
             this.label2.TabIndex = 0;
             this.label2.Text = "RFC:";
-            this.label2.Click += new System.EventHandler(this.label2_Click);
             // 
             // txtrfc
             // 
@@ -103,7 +101,6 @@
             this.label3.Size = new System.Drawing.Size(97, 25);
             this.label3.TabIndex = 0;
             this.label3.Text = "NOMBRE:";
-            this.label3.Click += new System.EventHandler(this.label3_Click);
             // 
             // txtnombre
             // 
@@ -134,7 +131,6 @@
             this.txtdireccion.Name = "txtdireccion";
             this.txtdireccion.Size = new System.Drawing.Size(254, 29);
             this.txtdireccion.TabIndex = 1;
-            this.txtdireccion.TextChanged += new System.EventHandler(this.txtdireccion_TextChanged);
             this.txtdireccion.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtdireccion_KeyPress);
             // 
             // btnsalir
@@ -282,11 +278,11 @@
             this.Controls.Add(this.txtcodigo);
             this.Controls.Add(this.label1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MaximizeBox = false;
             this.Name = "frmClientes";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "CATALOGO DE CLIENTES";
-            this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.frmClientes_FormClosing);
             this.Load += new System.EventHandler(this.frmClientes_Load_1);
             ((System.ComponentModel.ISupportInitialize)(this.dgclientes)).EndInit();
             this.ResumeLayout(false);

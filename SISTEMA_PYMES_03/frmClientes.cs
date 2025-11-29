@@ -16,7 +16,7 @@ namespace SISTEMA_PYMES_03
             InitializeComponent();
         }
 
-        ClsCliente c = new ClsCliente();
+        ClsAgricultores c = new ClsAgricultores();
        
 
         void validarNumeros(KeyPressEventArgs e)
@@ -34,8 +34,7 @@ namespace SISTEMA_PYMES_03
 
         private void frmClientes_FormClosing(object sender, FormClosingEventArgs e)
         {
-            frmMenu fm = new frmMenu();
-            fm.Show();
+            
         }
 
         public void EstadoInicial()
@@ -220,24 +219,5 @@ namespace SISTEMA_PYMES_03
             dgclientes.AllowUserToAddRows = false; // quitar la ultima fila en blanco
         }
 
-        private void label3_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void label2_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void txtdireccion_TextChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void txtcodigo_TextChanged(object sender, EventArgs e)
-        {
-
-        }
     }
 }

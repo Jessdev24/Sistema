@@ -3,8 +3,28 @@
   "WorkspaceRootPath": "C:\\Git\\Sistema\\SISTEMA_PYMES_03\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{597CDABB-A5C1-4AEA-A646-F2713354BF8B}|SISTEMA_PYMES_03\\SISTEMA_PYMES_03.csproj|c:\\git\\sistema\\sistema_pymes_03\\sistema_pymes_03\\clscliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{597CDABB-A5C1-4AEA-A646-F2713354BF8B}|SISTEMA_PYMES_03\\SISTEMA_PYMES_03.csproj|solutionrelative:sistema_pymes_03\\clscliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{597CDABB-A5C1-4AEA-A646-F2713354BF8B}|SISTEMA_PYMES_03\\SISTEMA_PYMES_03.csproj|c:\\git\\sistema\\sistema_pymes_03\\sistema_pymes_03\\verdetalles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{597CDABB-A5C1-4AEA-A646-F2713354BF8B}|SISTEMA_PYMES_03\\SISTEMA_PYMES_03.csproj|solutionrelative:sistema_pymes_03\\verdetalles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{597CDABB-A5C1-4AEA-A646-F2713354BF8B}|SISTEMA_PYMES_03\\SISTEMA_PYMES_03.csproj|c:\\git\\sistema\\sistema_pymes_03\\sistema_pymes_03\\nuevotractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{597CDABB-A5C1-4AEA-A646-F2713354BF8B}|SISTEMA_PYMES_03\\SISTEMA_PYMES_03.csproj|solutionrelative:sistema_pymes_03\\nuevotractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{597CDABB-A5C1-4AEA-A646-F2713354BF8B}|SISTEMA_PYMES_03\\SISTEMA_PYMES_03.csproj|C:\\Git\\Sistema\\SISTEMA_PYMES_03\\sistema_pymes_03\\frmtractores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{597CDABB-A5C1-4AEA-A646-F2713354BF8B}|SISTEMA_PYMES_03\\SISTEMA_PYMES_03.csproj|solutionrelative:sistema_pymes_03\\frmtractores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{597CDABB-A5C1-4AEA-A646-F2713354BF8B}|SISTEMA_PYMES_03\\SISTEMA_PYMES_03.csproj|C:\\Git\\Sistema\\SISTEMA_PYMES_03\\sistema_pymes_03\\mdimen\u00FA.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{597CDABB-A5C1-4AEA-A646-F2713354BF8B}|SISTEMA_PYMES_03\\SISTEMA_PYMES_03.csproj|solutionrelative:sistema_pymes_03\\mdimen\u00FA.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{597CDABB-A5C1-4AEA-A646-F2713354BF8B}|SISTEMA_PYMES_03\\SISTEMA_PYMES_03.csproj|c:\\git\\sistema\\sistema_pymes_03\\sistema_pymes_03\\editartractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{597CDABB-A5C1-4AEA-A646-F2713354BF8B}|SISTEMA_PYMES_03\\SISTEMA_PYMES_03.csproj|solutionrelative:sistema_pymes_03\\editartractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{597CDABB-A5C1-4AEA-A646-F2713354BF8B}|SISTEMA_PYMES_03\\SISTEMA_PYMES_03.csproj|c:\\git\\sistema\\sistema_pymes_03\\sistema_pymes_03\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{597CDABB-A5C1-4AEA-A646-F2713354BF8B}|SISTEMA_PYMES_03\\SISTEMA_PYMES_03.csproj|solutionrelative:sistema_pymes_03\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,20 +34,82 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ClsCliente.cs",
-              "DocumentMoniker": "C:\\Git\\Sistema\\SISTEMA_PYMES_03\\SISTEMA_PYMES_03\\ClsCliente.cs",
-              "RelativeDocumentMoniker": "SISTEMA_PYMES_03\\ClsCliente.cs",
-              "ToolTip": "C:\\Git\\Sistema\\SISTEMA_PYMES_03\\SISTEMA_PYMES_03\\ClsCliente.cs",
-              "RelativeToolTip": "SISTEMA_PYMES_03\\ClsCliente.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAOAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "frmLogin.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Git\\Sistema\\SISTEMA_PYMES_03\\SISTEMA_PYMES_03\\frmLogin.cs",
+              "RelativeDocumentMoniker": "SISTEMA_PYMES_03\\frmLogin.cs",
+              "ToolTip": "C:\\Git\\Sistema\\SISTEMA_PYMES_03\\SISTEMA_PYMES_03\\frmLogin.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SISTEMA_PYMES_03\\frmLogin.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T15:25:08.01Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T15:14:12.007Z",
+              "IsPinned": true,
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MDIMen\u00FA.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Git\\Sistema\\SISTEMA_PYMES_03\\SISTEMA_PYMES_03\\MDIMen\u00FA.cs",
+              "RelativeDocumentMoniker": "SISTEMA_PYMES_03\\MDIMen\u00FA.cs",
+              "ToolTip": "C:\\Git\\Sistema\\SISTEMA_PYMES_03\\SISTEMA_PYMES_03\\MDIMen\u00FA.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SISTEMA_PYMES_03\\MDIMen\u00FA.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T00:24:29.803Z",
+              "IsPinned": true,
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmTractores.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Git\\Sistema\\SISTEMA_PYMES_03\\SISTEMA_PYMES_03\\frmTractores.cs",
+              "RelativeDocumentMoniker": "SISTEMA_PYMES_03\\frmTractores.cs",
+              "ToolTip": "C:\\Git\\Sistema\\SISTEMA_PYMES_03\\SISTEMA_PYMES_03\\frmTractores.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SISTEMA_PYMES_03\\frmTractores.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T14:43:52.611Z",
+              "IsPinned": true,
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VerDetalles.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Git\\Sistema\\SISTEMA_PYMES_03\\SISTEMA_PYMES_03\\VerDetalles.cs",
+              "RelativeDocumentMoniker": "SISTEMA_PYMES_03\\VerDetalles.cs",
+              "ToolTip": "C:\\Git\\Sistema\\SISTEMA_PYMES_03\\SISTEMA_PYMES_03\\VerDetalles.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SISTEMA_PYMES_03\\VerDetalles.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T18:36:56.301Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NuevoTractor.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Git\\Sistema\\SISTEMA_PYMES_03\\SISTEMA_PYMES_03\\NuevoTractor.cs",
+              "RelativeDocumentMoniker": "SISTEMA_PYMES_03\\NuevoTractor.cs",
+              "ToolTip": "C:\\Git\\Sistema\\SISTEMA_PYMES_03\\SISTEMA_PYMES_03\\NuevoTractor.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SISTEMA_PYMES_03\\NuevoTractor.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T18:35:09.565Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EditarTractor.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Git\\Sistema\\SISTEMA_PYMES_03\\SISTEMA_PYMES_03\\EditarTractor.cs",
+              "RelativeDocumentMoniker": "SISTEMA_PYMES_03\\EditarTractor.cs",
+              "ToolTip": "C:\\Git\\Sistema\\SISTEMA_PYMES_03\\SISTEMA_PYMES_03\\EditarTractor.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SISTEMA_PYMES_03\\EditarTractor.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T18:36:05.968Z",
+              "EditorCaption": " [Dise\u00F1o]"
             }
           ]
         }

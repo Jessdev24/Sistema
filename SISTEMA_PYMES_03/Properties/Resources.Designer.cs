@@ -153,6 +153,26 @@ namespace SISTEMA_PYMES_03.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap users_icon_icons_com_57999 {
+            get {
+                object obj = ResourceManager.GetObject("users_icon-icons.com_57999", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap users_icon_icons_com_57999__1_ {
+            get {
+                object obj = ResourceManager.GetObject("users_icon-icons.com_57999 (1)", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap UsuarioLogo {
             get {
                 object obj = ResourceManager.GetObject("UsuarioLogo", resourceCulture);

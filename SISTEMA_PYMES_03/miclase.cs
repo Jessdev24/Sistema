@@ -7,7 +7,7 @@ namespace SISTEMA_PYMES_03
 {
     class miclase
     {
-        public static string conexion = "server=127.0.0.1; user=root; password=; database=bdpymes03";
+        public static string conexion = "server=127.0.0.1; user=root; password=rootroot ; database=bdpymes03";
     }
 
 }

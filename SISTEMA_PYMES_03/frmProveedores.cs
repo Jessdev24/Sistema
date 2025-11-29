@@ -30,8 +30,7 @@ namespace SISTEMA_PYMES_03
        private void btnsalir_Click_1(object sender, EventArgs e)
         {
             this.Close();
-            frmMenu fm = new frmMenu();
-            fm.Show();
+            
         }
 
 
